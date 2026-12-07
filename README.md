@@ -2,11 +2,17 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**2** solved · 0 problems · 0 labs · 0 math · 2 intuition
+**3** solved · 0 problems · 1 labs · 0 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
 [**Browse the interactive portfolio**](https://whr-mmmax.github.io/deep-ml/) to replay this filling in over time.
+
+## Labs
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Train a Linear Regression Model](https://www.deep-ml.com/labs/18) | easy | 2026-12-07 | [solution](labs/0018-train-a-linear-regression-model) |
 
 ## Intuition
 
